@@ -82,8 +82,8 @@ teams, managing pilots and using evidence to guide product decisions.
 
 ## Contact
 
--   LinkedIn: **\[Add verified LinkedIn URL\]**
--   Email: **\[Add preferred professional email\]**
+-   LinkedIn: https://www.linkedin.com/in/raj-aryan/
+-   Email: rajaryanpro79@gmail.com
 -   Location: Chennai, India \| Open to opportunities across India and
     internationally
 
