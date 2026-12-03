@@ -28,12 +28,9 @@ teams, managing pilots and using evidence to guide product decisions.
 
 ## Selected case studies
 
--   [SmartTIPS --- AI-enabled academic delivery
-    product](case-studies/smarttips.md)
--   [SmartMeet --- leadership operations and strategic
-    visibility](case-studies/smartmeet.md)
--   [Aditya Birla Capital --- digital lending
-    growth](case-studies/bfsi-lending.md)
+- [SmartTIPS — AI-enabled academic delivery product](smarttips.md)
+- [SmartMeet — leadership operations and strategic visibility](smartmeet.md)
+- [Aditya Birla Capital — digital lending growth](bfsi-lending.md)
 
 ## Experience snapshot
 
