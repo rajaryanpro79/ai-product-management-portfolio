@@ -1,61 +1,39 @@
-# SmartMeet --- leadership operations and strategic visibility platform
+# SmartMeet — enterprise leadership and meeting-intelligence platform
 
-**Role:** Product-side management \| **Organisation:** SRM Holdings Pvt
-Ltd \| **Domain:** Enterprise software / higher education
+**Role:** Product-side management | **Organisation:** SRM Holdings Pvt Ltd | **Domain:** Enterprise software / institutional governance
 
-## Context
+## Problem and product intent
 
-Senior university leaders need a consolidated view of strategic
-priorities, meeting outcomes, decisions, commitments and progress across
-institutional functions. Information can otherwise remain distributed
-across meetings, documents and functional updates.
+Leadership decisions and follow-through can become fragmented across meetings, documents and functional updates. SmartMeet is a web platform designed to help institutional leaders capture meeting intelligence, make decisions and commitments visible, and track follow-through.
 
-SmartMeet is a web platform initiative intended to streamline operations
-and provide real-time strategic visibility to university leadership.
+## Product discovery
 
-## Product concept and modules
+I engaged approximately 20–22 stakeholders across three campuses and corporate discussions to understand leadership and operational workflows. During development, the need for stronger follow-through on missed tasks emerged as an important workflow requirement. I translated that learning into product backlog and feature considerations.
 
-The product scope included: - Board Cockpit - Strategic Pillars -
-Meeting Directive - Decision Directive - Commitments / Proposal -
-Meeting Intelligence - Categories Overview - Campus Comparison
+## Product capabilities
 
-These are elements of the planned product structure, not confirmation
-that every module was fully deployed or adopted.
+The product scope includes meeting recording and transcription, AI-generated minutes, decision and task extraction, assignment and reassignment, status tracking, dependencies and delay notifications, search, access controls and dashboards.
+
+The institutional dashboard is intended to support alignment and visibility across priorities and functions; it is not an employee performance-scoring system.
 
 ## My contribution
 
--   Work with stakeholders to understand leadership workflows and
-    information needs.
--   Translate needs into product requirements and module priorities.
--   Coordinate technical teams through development, testing and
-    demonstrations.
--   Support prioritisation and alignment across product stakeholders.
--   Contribute to business-case and investment discussions.
+I led product-side discovery and requirements, mapped workflows, prioritised features, coordinated engineering, supported testing and demonstrations, and participated in onboarding, training and feedback collection. I also worked on product positioning and investment discussions. Engineering teams implemented the platform and its AI components.
 
-I do not claim to have personally engineered the platform or its
-underlying AI/analytics components.
+## Deployment evidence
 
-## Product considerations
+SmartMeet has been deployed at SRM Global Hospital, with approximately 30 users across Marketing, Operations, Nursing and the COO office. The COO is a sponsor and active user. This establishes a live deployment and user exposure; no quantified improvement in meeting time, task closure or operational performance is claimed at this stage. It is not being presented as an externally paying customer deployment.
 
-A leadership platform should help leaders understand active priorities,
-decisions made, commitment owners, overdue or blocked actions, and
-differences across categories or campuses. Ownership, status and next
-actions should be clear, with appropriate access controls and data
-governance.
+## Commercial model and roadmap boundary
 
-## Proposed next validation
+Proposed annual pricing tiers were defined as Copper (free, up to 10 users), Silver (₹2,000, up to 50 users), Gold (₹5,500, up to 250 users) and Platinum (₹7,000, up to 500 users). These are proposed tiers, not evidence of realised revenue.
 
-Use one leadership workflow, such as tracking meeting decisions and
-commitments: 1. Map the workflow from meeting discussion to closure. 2.
-Identify the minimum information leaders and owners need. 3. Test
-whether directive and commitment views reduce follow-up effort. 4.
-Collect feedback from leaders and action owners. 5. Track completion
-visibility, time to update and adoption.
+SSO, chatbot, ERP/LMS/CRM integrations, an independent conferencing platform and broader institutional intelligence are roadmap concepts, not confirmed deployed capabilities.
 
-These are proposed steps, not claimed outcomes.
+## What I would measure next
+
+For the deployed hospital workflow, I would track meeting capture coverage, accuracy/usefulness of extracted actions, time from meeting to assigned action, overdue task visibility, closure rates and active usage by role. These are proposed measures, not reported outcomes.
 
 ## What this demonstrates
 
-Enterprise product thinking, senior stakeholder discovery, workflow and
-dashboard prioritisation, cross-functional delivery and translating
-management needs into software modules.
+Enterprise product discovery, stakeholder engagement, workflow-led feature development, product backlog evolution, AI-enabled platform delivery, deployment support and disciplined separation of live capabilities from roadmap.
