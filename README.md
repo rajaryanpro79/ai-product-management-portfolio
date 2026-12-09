@@ -1,93 +1,68 @@
-# Raj Aryan \| AI & Digital Product Management Portfolio
+# Raj Aryan | Product Management Portfolio
 
-**AI & Digital Product Manager \| BFSI \| Enterprise Products \| Product
-Strategy & Delivery**
+**Product Management | AI-enabled Products | Enterprise Platforms | Product Strategy & Delivery**
 
-This portfolio presents selected examples of product-side management,
-enterprise technology delivery and financial-services growth. My work
-focuses on understanding business problems, translating them into
-product requirements, prioritising roadmaps, coordinating engineering
-teams, managing pilots and using evidence to guide product decisions.
+I manage digital product initiatives from problem framing and stakeholder discovery through requirements, prioritisation, engineering coordination, testing, pilot or deployment support, and go-to-market planning. My experience spans AI-enabled education products, enterprise leadership platforms, healthcare marketplace concepts, and commercial growth.
 
-> **Experience scope:** My AI experience is primarily product management
-> and delivery oversight. I manage AI-enabled product initiatives,
-> coordinate developers and engineering teams, and make product
-> decisions. I do not claim to have personally engineered or trained the
-> underlying AI models.
+**Product role and technical boundary:** My experience is product strategy and delivery management for technology products. I work with engineering teams on requirements, workflows, prioritisation, testing and release decisions. I do not claim to have personally built or trained AI models.
 
-## Core strengths
+## Selected product case studies
 
--   Product discovery, requirements, roadmap and feature prioritisation.
--   AI-enabled product delivery management, testing, demonstrations and
-    pilot execution.
--   BFSI domain context: digital lending acquisition, MSME/SoHo lending
-    workflows and financial analysis.
--   Enterprise stakeholder coordination and cross-functional delivery.
--   Business cases, investment prioritisation, vendor management and
-    operational improvement.
+| Product | Domain | Stage / evidence |
+|---|---|---|
+| [SmartTIPS](smarttips.md) | AI-enabled EdTech | Soft-launched to 250 faculty across FLABS, SRM IST Online and Management; all 250 used the platform at least once. |
+| [SmartMeet](smartmeet.md) | Enterprise platform | Deployed at SRM Global Hospital with around 30 users across operational functions; early deployment, no quantified outcome claim yet. |
+| [HealthMate](healthmate.md) | HealthTech marketplace | Product concept enriched through stakeholder engagement, journeys, features, commercial model and funding proposal; on hold, not launched. |
 
-## Selected case studies
+## Additional business and commercial experience
 
-- [SmartTIPS — AI-enabled academic delivery product](smarttips.md)
-- [SmartMeet — leadership operations and strategic visibility](smartmeet.md)
-- [Aditya Birla Capital — digital lending growth](bfsi-lending.md)
+- [Go Pro Foods / Gas Africa](go-pro-foods-gas-africa.md) — built and expanded a food business commercial function; portfolio and working-capital analysis, banking relationships, SKU and channel development.
+- [SRM Sikkim Online](srm-sikkim-online.md) — online programme positioning, acquisition strategy, revenue planning, content development and partner/vendor coordination.
+- [Earlier growth and digital work](earlier-growth-and-digital.md) — education acquisition and digital transformation at SRM University–AP, plus BFSI digital lending acquisition at Asymetrique.
+
+## Product management scope
+
+- Product discovery, stakeholder engagement and workflow understanding.
+- Product strategy, value proposition and roadmap development.
+- Requirements, user journeys, feature prioritisation and backlog coordination.
+- Cross-functional delivery with engineering, vendors and business stakeholders.
+- Testing, demonstrations, pilot execution, deployment support and feedback synthesis.
+- Business cases, budgeting, investment prioritisation and go-to-market planning.
+- AI-enabled product oversight, with implementation delivered by technical specialists.
 
 ## Experience snapshot
 
-### SRM Holdings Pvt Ltd --- Manager, Digital Products \| October 2023--Present
+**SRM Holdings Pvt Ltd — Manager, Digital Products | October 2023–Present**
 
--   Manage product-side delivery across SmartTIPS, SmartMeet and
-    HealthMate, translating stakeholder needs into requirements, roadmap
-    priorities, feature decisions, testing plans and pilot execution
-    with engineering teams.
--   Coordinate approximately 19 technical resources and around 40
-    stakeholders.
--   Secured ₹2.3 crore in Board-approved funding for SmartTIPS and
-    SmartMeet through business cases and investment prioritisation. This
-    figure excludes HealthMate.
--   SmartTIPS pilot activity included 150+ hours of testing and
-    engagement with 50+ faculty members. Feedback was mixed and
-    management approval was pending at the point documented.
+Manage product-side work across SmartTIPS, SmartMeet and HealthMate, alongside digital programme initiatives. Business cases and investment prioritisation secured ₹2.3 crore in Board-approved funding for SmartTIPS and SmartMeet, including ₹1.25 crore specifically approved for SmartTIPS. Coordinate internal and outsourced technology resources across product delivery.
 
-### Asymmetrique Communications --- Marketing Strategist \| April 2016--July 2018
+**Go Pro Foods / Gas Africa — Deputy Manager, Business Growth | October 2021–September 2023**
 
--   Worked on Aditya Birla Capital MSME/SoHo lending acquisition
-    programmes, including a digital loan eligibility calculator.
--   Contributed to digital acquisition initiatives during a period when
-    monthly digital loan disbursement increased from ₹5 crore to ₹12
-    crore. This is a contribution, not sole ownership of the increase.
+Worked across commercial function development, SKU expansion, customer and supplier networks, sales, financial modelling, cash flow, working capital and banking relationships. The combined monthly sales portfolio was approximately KES 33 million across Go Pro Foods and Gas Africa; this is not attributed solely to Go Pro Foods.
 
-### Go Pro Foods / Gas Africa --- Deputy Manager, Business Growth \| October 2021--September 2023
+**SRM University–AP — Assistant Manager, Digital Marketing | July 2018–April 2021**
 
--   Worked on financial analysis, budgets, projections, cash flow and
-    working-capital requirements.
--   Managed banking relationships involving overdrafts, term loans,
-    working capital and trade finance.
--   Supported an overdraft increase from KES 40 million to KES 60
-    million and prepared a KES 150 million term-loan proposal that was
-    approved and partially utilised.
+Managed digital acquisition activity with an annual budget of ₹63 lakh. Paid admissions increased from 811 to 1,200 (+48%) while cost per admit reduced from ₹6,481 to ₹5,250 (-19%) by year three.
 
-## Product approach
+**Asymetrique Communications — Marketing Strategist | April 2016–July 2018**
 
-1.  Understand users, workflows, pain points and business outcomes.
-2.  Frame the product opportunity, assumptions and success measures.
-3.  Translate needs into requirements and priorities; align stakeholders
-    and engineering.
-4.  Validate through testing, pilots and feedback.
-5.  Recommend whether to iterate, expand, pause or test a narrower use
-    case.
+Worked on institutional and BFSI accounts, including Aditya Birla Capital MSME/SoHo digital lending acquisition. The monthly digital loan disbursement increase from ₹5 crore to ₹12 crore was a broader team outcome, not solely my individual contribution.
+
+## How I approach product work
+
+1. Understand the user, workflow, business problem and decision context.
+2. Separate evidence from assumptions and define the product opportunity.
+3. Translate the opportunity into requirements, journeys and prioritised increments.
+4. Align business stakeholders and engineering on scope, trade-offs and delivery.
+5. Validate through testing, pilots, deployment feedback and adoption evidence.
+6. Recommend whether to iterate, expand, pause or run a narrower validation.
 
 ## Contact
 
--   LinkedIn: https://www.linkedin.com/in/raj-aryan/
--   Email: rajaryanpro79@gmail.com
--   Location: Chennai, India \| Open to opportunities across India and
-    internationally
+- LinkedIn: [linkedin.com/in/raj-aryan](https://www.linkedin.com/in/raj-aryan/)
+- GitHub: [github.com/rajaryanpro79](https://github.com/rajaryanpro79)
+- Location: Chennai, India | Open to opportunities across India and internationally
 
-## Confidentiality
+## Confidentiality and evidence
 
-This is a public-safe summary. It excludes proprietary source code,
-internal architecture, customer/student data, confidential dashboards,
-internal screenshots, vendor pricing and non-public institutional
-information. Product details and outcomes are limited to information
-suitable for professional discussion.
+This public portfolio excludes proprietary source code, internal architecture, customer/student personal data, confidential dashboards, internal screenshots and non-public institutional information. It distinguishes launched or deployed capabilities from pilots, proposals and roadmap items. Cross-functional commercial outcomes are not represented as individual-only achievements.
