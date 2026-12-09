@@ -1,71 +1,40 @@
-# SmartTIPS --- AI-enabled academic delivery product
+# SmartTIPS — AI-enabled academic delivery product
 
-**Role:** Product-side management \| **Organisation:** SRM Holdings Pvt
-Ltd \| **Domain:** Education technology
+**Role:** Product-side management | **Organisation:** SRM Holdings Pvt Ltd | **Domain:** Education technology
 
-## Context
+## Problem and product intent
 
-Academic institutions need visibility into whether classroom delivery is
-aligned with approved syllabi and learning expectations. Periodic
-reviews and manual observation may not provide timely signals or
-actionable feedback.
+Academic institutions need timely visibility into classroom delivery, alignment with approved curriculum and signals that may warrant academic review. SmartTIPS is an AI-enabled product initiative intended to support academic delivery and quality assurance.
 
-SmartTIPS was developed as an AI-enabled product initiative to support
-academic delivery and quality assurance.
+The product intent has three themes:
+- Academic delivery and alignment, including comparison of captured sessions with curriculum expectations.
+- Quality and compliance alerts that help academic leaders identify signals for review.
+- Peer learning and real-time student assessment.
 
-## Product intent
-
-The product initiative was framed around three intended outcomes: -
-Support alignment between live classroom instruction and approved
-syllabi. - Help identify academic quality and compliance signals for
-review. - Support peer learning and real-time student assessment.
-
-These are product objectives, not a claim that every capability was
-fully deployed or commercially launched.
+These are product objectives; not every concept in the broader product vision should be read as deployed.
 
 ## My contribution
 
-My role has been on the product and delivery-management side: -
-Translate stakeholder needs into product requirements and priorities. -
-Coordinate technical teams on feature delivery, testing and
-demonstrations. - Support pilot planning and execution. - Gather and
-interpret faculty feedback. - Help prioritise product changes and next
-validation steps. - Work with stakeholders on academic quality-assurance
-positioning.
+I have led product-side work across product framing, stakeholder requirements, workflows, prioritisation, roadmap, testing, demonstrations, pilot execution, feedback synthesis and business-case discussions. I coordinate with engineering teams responsible for implementation. I do not claim to have built or trained the underlying AI models.
 
-I did not personally build or train the underlying AI models;
-engineering implementation was undertaken by the technical team.
+## Validation and launch evidence
 
-## Pilot and evidence
+**Earlier pilot:** More than 150 hours of testing and engagement with 50+ faculty across SRM University Sikkim Online, SRM University IST Online and SRM University IST campus. Feedback was mixed. Faculty adoption and management approval were not yet complete at that stage.
 
--   150+ hours of testing.
--   Engagement with 50+ faculty members.
--   Pilot exposure across SRM University Sikkim Online, SRM University
-    IST Online and SRM University IST campus.
+**December 2026 soft launch:** SmartTIPS was soft-launched to faculty across FLABS, SRM IST Online and Management. 250 faculty were onboarded, and all 250 used the platform at least once. The reported usage at the time of the update extended to lectures within the launched scope. This is an initial usage signal, not evidence of sustained retention or independently measured learning improvement.
 
-Feedback was mixed. Some faculty members saw value in improving lecture
-delivery, while others expressed concern about continuous monitoring.
-Management approval was pending at the point captured in the project
-notes.
+## Investment and product scope
 
-## Product learning
+A combined ₹2.3 crore Board-approved funding envelope was secured for SmartTIPS and SmartMeet. ₹1.25 crore was specifically approved for SmartTIPS.
 
-A product intended to improve academic quality must communicate value to
-faculty, not only provide visibility to management. The proposition
-needs to balance quality assurance, faculty enablement, transparent use
-of session insights and clear communication about what is measured.
+The initial platform scope includes lecture/session capture, AI-generated summaries and curriculum comparison. Other capabilities discussed during product development include QR-based live polls and assessment workflows linked with LMS/ERP marks; these should be described according to their actual release status and not assumed to be part of the soft-launch baseline.
 
-## Proposed next validation
+## Product learning and next measurement
 
-1.  Agree on a transparent, limited set of academic quality indicators.
-2.  Explain the purpose and use of indicators to participating faculty.
-3.  Test whether insights are understandable and actionable.
-4.  Collect faculty and academic-leadership feedback separately.
-5.  Measure adoption, usefulness and workflow burden before expanding.
+The product must make its value clear to faculty as well as academic leadership. Relevant next measures include repeat faculty usage, share of eligible lectures covered, usefulness of summaries and curriculum comparisons, workflow burden, and the proportion of identified signals that lead to appropriate academic action.
 
-These are proposed steps, not completed results.
+These are recommended measures, not claimed results.
 
 ## What this demonstrates
 
-AI product management, stakeholder alignment, pilot management, feedback
-synthesis, adoption-risk identification and focused validation planning.
+AI-enabled product management, academic stakeholder alignment, roadmap and scope management, pilot-to-soft-launch progression, engineering coordination, adoption measurement and evidence-based product communication.
